@@ -1,18 +1,9 @@
 # Welcome to the hello-world wiki!
-## Welcome
-### Welcome
+## Git에서 기본 브랜치를 main으로 바꾸는 법
 
-Welcome **Welcome** _Welcome_
 ```
-assss
+git config --global init.defaultBranch main
 ```
-* 111
-* 222
-1. qqq
-2. www
-> aaaaaa
-> 2222aaaa
 
-
-***
-nnn
+### 참고
+[https://blog.outsider.ne.kr/1503](https://blog.outsider.ne.kr/1503)
